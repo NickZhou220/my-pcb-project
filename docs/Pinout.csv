@@ -1,5 +1,4 @@
-Pin Name,Signal,Function,Port,Pin Number,Mode,Alternate Function,Output Type,Output Speed,Pull-up/Pull-down,Comment
-PA9,UART_TX,USART1_TX,A,9,Alternate,7,PP,HIGH,NOPULL,"Debug console"
-PC13,BTN_USER,GPIO_EXTI13,C,13,Input,,OD,LOW,PULLUP,"User button"
-PA0,ADC_IN0,ADC1_IN0,A,0,Analog(模拟),,,NOPULL,"Battery sense"
-
+Pin Name,   Signal,        Function,      Port,   Pin Number,    Mode,         Alternate Function,    Output Type,   Output Speed,  Pull-up/Pull-down,      Comment
+PA9,        UART_TX,       USART1_TX,     A,      9,             Alternate,    7,                     PP,            HIGH,          NOPULL,             "Debug console"
+PC13,       BTN_USER,      GPIO_EXTI13,   C,      13,            Input,         ,                     OD,            LOW,           PULLUP,              "User button"
+PA0,        ADC_IN0,       ADC1_IN0,      A,      0,             Analog(模拟)   ,                      ,                ,           NOPULL,              "Battery sense"
